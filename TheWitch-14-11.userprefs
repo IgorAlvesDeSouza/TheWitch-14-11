@@ -1,10 +1,11 @@
 ﻿<Properties StartupItem="Assembly-CSharp-firstpass.csproj">
   <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" PreferredExecutionTarget="Unity.Instance.Unity Editor" />
-  <MonoDevelop.Ide.Workbench ActiveDocument="Assets\_Scripts\switch.js">
+  <MonoDevelop.Ide.Workbench ActiveDocument="Assets\_Scripts\flashLight.js">
     <Files>
       <File FileName="Assets\_Scripts\footStep.js" Line="1" Column="1" />
       <File FileName="Assets\_Scripts\runWalk.js" Line="1" Column="1" />
-      <File FileName="Assets\_Scripts\switch.js" Line="1" Column="1" />
+      <File FileName="Assets\_Scripts\flashLight.js" Line="112" Column="38" />
+      <File FileName="Assets\_Scripts\pilha.js" Line="36" Column="1" />
     </Files>
   </MonoDevelop.Ide.Workbench>
   <MonoDevelop.Ide.DebuggingService.Breakpoints>
